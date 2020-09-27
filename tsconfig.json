@@ -1,24 +1,25 @@
 {
-  "include": ["src/**/*"],
+  "include": ["packages/**/*"],
+  "exclude": ["dist/**/*", "node_modules/**/*", "scripts/**/*"],
   "compilerOptions": {
     "outDir": "dist",
-    "rootDir": "src",
 
     "module": "esnext",
     "moduleResolution": "node",
     "target": "es2019",
     "esModuleInterop": true,
     "sourceMap": true,
-    "jsx": "react",
     "lib": ["esnext", "dom"],
+    "jsx": "react",
 
     "alwaysStrict": true,
-    "declaration": true,
+    "declaration": false,
+    "experimentalDecorators": true,
     "forceConsistentCasingInFileNames": true,
     "noImplicitAny": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "skipLibCheck": false,
-    "strictNullChecks": true
+    "strict": true
   }
 }
