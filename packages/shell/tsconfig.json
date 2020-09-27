@@ -1,0 +1,28 @@
+{
+  // extends not working properly in Parcel v1
+  "extends": "../../tsconfig.json",
+  "include": ["**/*"],
+  "exclude": ["dist/**/*", "node_modules/**/*"],
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": ".",
+
+    "module": "esnext",
+    "moduleResolution": "node",
+    "target": "es2019",
+    "esModuleInterop": true,
+    "sourceMap": true,
+    "lib": ["esnext", "dom"],
+    "jsx": "react",
+
+    "alwaysStrict": true,
+    "declaration": false,
+    "experimentalDecorators": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": false,
+    "strict": true
+  }
+}
