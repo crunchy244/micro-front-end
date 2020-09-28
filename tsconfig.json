@@ -14,7 +14,6 @@
 
     "alwaysStrict": true,
     "declaration": false,
-    "experimentalDecorators": true,
     "forceConsistentCasingInFileNames": true,
     "noImplicitAny": true,
     "noUnusedLocals": true,
